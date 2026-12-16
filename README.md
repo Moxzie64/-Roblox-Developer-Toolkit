@@ -59,8 +59,6 @@ All three modules have been tested in Roblox Studio.
 - PlayerDataUtils: Passed
 - PlayerDataUtils Reset: Passed
 
- ## Test Results
-
-All three modules successfully tested in Roblox Studio.
+## Test Results
 
 ![Roblox Studio Test Results](roblox-studio-tests.webp)
