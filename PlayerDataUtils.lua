@@ -15,7 +15,6 @@ function PlayerDataUtils.AddCoins(data, amount)
 	assert(type(amount) == "number", "Amount must be a number")
 
 	data.Coins = (data.Coins or 0) + amount
-
 	return data.Coins
 end
 
@@ -24,12 +23,21 @@ function PlayerDataUtils.AddXP(data, amount)
 	assert(type(amount) == "number", "Amount must be a number")
 
 	data.XP = (data.XP or 0) + amount
-
 	return data.XP
 end
 
 function PlayerDataUtils.Reset(data)
-	return PlayerDataUtils.CreateDefaultData()
+	local defaults = PlayerDataUtils.CreateDefaultData()
+
+	for key in pairs(data) do
+		data[key] = nil
+	end
+
+	for key, value in pairs(defaults) do
+		data[key] = value
+	end
+
+	return data
 end
 
 return PlayerDataUtils
