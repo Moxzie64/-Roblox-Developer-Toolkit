@@ -52,14 +52,14 @@ This project is licensed under the MIT License.
 
 ## Testing
 
-All four modules have been tested in Roblox Studio.
+All three modules have been tested in Roblox Studio.
 
 - NumberFormatter: Passed
 - Cooldown: Passed
 - PlayerDataUtils: Passed
 - PlayerDataUtils Reset: Passed
 
-- ## Test Results
+ ## Test Results
 
 All three modules successfully tested in Roblox Studio.
 
